@@ -1,0 +1,24 @@
+/* Part 1: CSS Animations */
+#box {
+  width: 100px;
+  height: 100px;
+  background: royalblue;
+  margin: 20px auto;
+  transition: transform 0.5s ease, background 0.5s ease;
+}
+
+/* Hover effect */
+#box:hover {
+  transform: scale(1.2);
+  background: tomato;
+}
+
+/* Keyframe animation */
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(200px); }
+}
+
+.slide-animation {
+  animation: slide 1s forwards;
+}
